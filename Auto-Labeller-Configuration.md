@@ -156,4 +156,8 @@ The configuration file which is called config.xml is located in the xml/config f
 | `<output path="./interface/output/ProdDec"/>` | This is the location for output messages which contain a record of the labels which have been printed. Typically these would be collected by Commandeer4j / Middleware4j so that the pallet data can be inserted into the C4J database.|
 | `<ssccSequence path=""/>` | If left blank this path will default to the xml/sscc folder within the application folder. You can override this if necessary by specifying a path here. |
 | `</paths>` | -------------- |
+| `<labels>` | -------------- |
+| `<pallet ssccPerPallet="1" labelsPerSSCC="2"/>` | |
+| `<semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` | |
+| `</labels>` | -------------- |
 
