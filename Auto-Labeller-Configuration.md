@@ -151,8 +151,8 @@ The configuration file which is called config.xml is located in the xml/config f
 |  `<updateURL>file:/myupdatepath/updates.xml</updateURL>` | Where to look for updates. |
 | `<updateMode>MANUAL</updateMode>` | Can be either MANUAL or AUTOMATIC |
 | `<paths>` | |
-| `<labelSync path="./remote_labels" frequency="120"/>` | |
-| `<dataSet path="./remote_dataset"/>` | |
-| `<output path="./interface/output/ProdDec"/>` | |
+| `<labelSync path="./remote_labels" frequency="120"/>` | This is the location where the application should search for updated label templates. |
+| `<dataSet path="./remote_dataset"/>` | This is where the application looks for data files which contain the base data for the label. |
+| `<output path="./interface/output/ProdDec"/>` | This is the location for output messages which contain a record of the labels which have been printed. Typically these would be collected by Commandeer4j / Middleware4j so that the pallet data can be inserted into the C4J database.|
 | `<ssccSequence path=""/>` | |
 | `</paths>` | |
