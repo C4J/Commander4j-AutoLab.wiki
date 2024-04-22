@@ -1,3 +1,5 @@
+## config.xml
+
 The configuration file which is called config.xml is located in the xml/config folder.
 
 ````xml
@@ -160,4 +162,7 @@ The configuration file which is called config.xml is located in the xml/config f
 | `<pallet ssccPerPallet="1" labelsPerSSCC="2"/>` | |
 | `<semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` | |
 | `</labels>` | -------------- |
+
+
+## email.xml
 
