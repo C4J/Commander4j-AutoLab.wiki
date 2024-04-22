@@ -166,3 +166,5 @@ The configuration file which is called config.xml is located in the xml/config f
 
 ## email.xml
 
+## sscc.xml
+
