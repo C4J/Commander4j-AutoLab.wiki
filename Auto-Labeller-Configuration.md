@@ -148,4 +148,4 @@ The configuration file which is called config.xml is located in the xml/config f
 |  `<debug suppressLabelPrint="false" suppressOutputMessage="false"/>` | This section is used for test/debug purposes only. By changing these values you can run the Auto Labeller module and suppress either the Label and/or the Message to Commander4j. (Production Declaration / Goods Receipt) | 
 |  `<watchDog port="8000"/>` | This is used to ensure that only 1 instance of the software can be running at once. If a second instance is loaded then the first copy is requested to close automatically. |
 |  `<email enabled="false"/>` | This option allows you to enable or disable the generation of emails by the application. You need to have configured EMAIL.XML correctly if emails are to be sent. |
-| updateURL | Where to look for updates. |
+|  `<updateURL>file:/myupdatepath/updates.xml</updateURL>` | Where to look for updates. |
