@@ -143,7 +143,7 @@ The configuration file which is called config.xml is located in the xml/config f
 </config>
 ````
 
-| Line No | Element | Description |
+| Element | Description |
 | - |- | :- |
 |  `<debug suppressLabelPrint="false" suppressOutputMessage="false"/>` | This section is used for test/debug purposes only. By changing these values you can run the Auto Labeller module and suppress either the Label and/or the Message to Commander4j. (Production Declaration / Goods Receipt) | 
 |  `<email enabled="false"/>` | This option allows you to enable or disable the generation of emails by the application. You need to have configured EMAIL.XML correctly if emails are to be sent. |
