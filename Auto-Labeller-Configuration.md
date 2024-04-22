@@ -149,4 +149,4 @@ The configuration file which is called config.xml is located in the xml/config f
 |  `<watchDog port="8000"/>` | This is used to ensure that only 1 instance of the software can be running at once. If a second instance is loaded then the first copy is requested to close automatically. |
 |  `<email enabled="false"/>` | This option allows you to enable or disable the generation of emails by the application. You need to have configured EMAIL.XML correctly if emails are to be sent. |
 |  `<updateURL>file:/myupdatepath/updates.xml</updateURL>` | Where to look for updates. |
-| <updateMode>MANUAL</updateMode> | Can be either MANUAL or AUTOMATIC |
+| `<updateMode>MANUAL</updateMode>` | Can be either MANUAL or AUTOMATIC |
