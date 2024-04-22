@@ -10,10 +10,10 @@ Overview
 
 There are four main sections to this document
 
-• Commander4j Configuration
-• Auto Labeller Installation
-• Auto Labeller Configuration
-• Operation of the application
+* Commander4j Configuration
+* Auto Labeller Installation
+* Auto Labeller Configuration
+* Operation of the application
 
 
 
