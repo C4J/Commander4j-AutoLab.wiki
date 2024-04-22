@@ -150,9 +150,9 @@ The configuration file which is called config.xml is located in the xml/config f
 |  `<email enabled="false"/>` | This option allows you to enable or disable the generation of emails by the application. You need to have configured EMAIL.XML correctly if emails are to be sent. |
 |  `<updateURL>file:/myupdatepath/updates.xml</updateURL>` | Where to look for updates. |
 | `<updateMode>MANUAL</updateMode>` | Can be either MANUAL or AUTOMATIC |
-|     `<paths>
-        <labelSync path="./remote_labels" frequency="120"/>
-        <dataSet path="./remote_dataset"/>
+| `<paths>
+<labelSync path="./remote_labels" frequency="120"/>
+<dataSet path="./remote_dataset"/>
         <output path="./interface/output/ProdDec"/>
         <ssccSequence path=""/>
     </paths>` | |
