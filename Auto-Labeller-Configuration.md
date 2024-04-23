@@ -171,14 +171,14 @@ Some of the configuration items held in the XML below will share the same name a
 |<sub>  `   <fieldName csv="PROD_UOM" db="UOM"/>` </sub>| |
 |<sub>  `   <fieldName csv="PROD_QUANTITY" db="QUANTITY"/>`</sub> | |
 |<sub>  `   <fieldName csv="DATE_OF_MANUFACTURE" db="DATE_CREATED"/>` </sub>| |
-|<sub>  `</fieldNamesLookup>` </sub>|-------------- |
-|<sub>  `<clone>` </sub>|-------------- |
+|<sub>  `</fieldNamesLookup>` </sub>|<sub>--------------</sub> |
+|<sub>  `<clone>` </sub>|<sub>--------------</sub> |
 |<sub>  `   <field from="QUANTITY" to="QUANTITY_DECIMALS"/>`</sub> | |
-|<sub>  `</clone>`</sub> |-------------- |
-|<sub>  `<formats>`</sub> |-------------- |
+|<sub>  `</clone>`</sub> |<sub>--------------</sub> |
+|<sub>  `<formats>`</sub> |<sub>--------------</sub> |
 |<sub>  `   <field name="QUANTITY" format="0000"/>`</sub> | |
 |<sub>  `   <field name="BASE_QUANTITY" format="0000"/>` </sub>| |
-|<sub>  `</formats>`</sub> |-------------- |
+|<sub>  `</formats>`</sub> |<sub>--------------</sub> |
 
 ## email.xml
 ````xml
