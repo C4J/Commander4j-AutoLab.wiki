@@ -154,6 +154,11 @@ Some of the configuration items held in the XML below will share the same name a
 | `<url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>` | URL which includes dpi and paper size|
 | `</labelary>` |-------------- |
 | `<productionLines>` |-------------- |
+| `<productionLine name="LINE 1" enabled="Y">` | |
+| `<modbus name="LINE 1">` | |
+| `</modbus>` |-------------- |
+| `<ipaddress>127.0.0.1</ipaddress>` |-------------- |
+| `</productionLine>` |-------------- |
 | `</productionLines>` |-------------- |
 
 ## email.xml
