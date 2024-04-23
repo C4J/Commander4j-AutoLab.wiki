@@ -161,7 +161,7 @@ Some of the configuration items held in the XML below will share the same name a
 | `<coilAddress>1</coilAddress>` |The coil number to monitor for trigger events |
 | `<timeout>4000</timeout>` |Modbus timeout |
 | `<coilTriggerValue>true</coilTriggerValue>` |Trigger value |
-| `<semiPalletCoilAddress>2</semiPalletCoilAddress>` |-------------- |
+| `<semiPalletCoilAddress>2</semiPalletCoilAddress>` |Alternative coil to use for secondary pallet configuration.|
 | `</modbus>` |-------------- |
 | `</productionLine>` |-------------- |
 | `</productionLines>` |-------------- |
