@@ -152,6 +152,7 @@ Some of the configuration items held in the XML below will share the same name a
 | `</controls>` | -------------- |
 | `<labelary enabled="true">` | |
 | `<url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>` | |
+| `</labelary>` | |
 
 ## email.xml
 ````xml
