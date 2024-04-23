@@ -151,8 +151,8 @@ Some of the configuration items held in the XML below will share the same name a
 | `<system key="SSCC AUTO CONFIRM" value="Y">` | Flag to determine if Commander4j automatically determines that the pallet exists and can be confirmed - OR requires a separate confirmation scan. |
 | `</controls>` | -------------- |
 | `<labelary enabled="true">` | The application can display a preview of the label using a very useful webite https://labelary.com/viewer.html |
-| `<url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>` | |
-| `</labelary>` | |
+| `<url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>` | URL which includes dpi and paper size|
+| `</labelary>` |-------------- |
 
 ## email.xml
 ````xml
