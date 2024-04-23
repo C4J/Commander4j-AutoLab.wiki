@@ -150,6 +150,8 @@ Some of the configuration items held in the XML below will share the same name a
 | `<system key="EXPIRY DATE MODE" value="SSCC">` | BATCH or SSCC |
 | `<system key="SSCC AUTO CONFIRM" value="Y">` | Flag to determine if Commander4j automatically determines that the pallet exists and can be confirmed - OR requires a separate confirmation scan. |
 | `</controls>` | -------------- |
+| `<labelary enabled="true">` | |
+| `<url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>` | |
 
 ## email.xml
 ````xml
