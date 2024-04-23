@@ -131,8 +131,8 @@ A single instance of the application can support multiple printers if required. 
 | `<ssccSequence path=""/>` | If left blank this path will default to the xml/sscc folder within the application folder. You can override this if necessary by specifying a path here. |
 | `</paths>` | -------------- |
 | `<labels>` | -------------- |
-| `<pallet ssccPerPallet="1" labelsPerSSCC="2"/>` | |
-| `<semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` | |
+| `<pallet ssccPerPallet="1" labelsPerSSCC="2"/>` | Two types of pallet configuration are supported pallet and semiPallet |
+| `<semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` |  Two types of pallet configuration are supported pallet and semiPallet |
 | `</labels>` | -------------- |
 
 
