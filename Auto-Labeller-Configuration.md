@@ -156,8 +156,13 @@ Some of the configuration items held in the XML below will share the same name a
 | `<productionLines>` |-------------- |
 | `<productionLine name="LINE 1" enabled="Y">` | |
 | `<modbus name="LINE 1">` | |
-| `</modbus>` |-------------- |
 | `<ipaddress>127.0.0.1</ipaddress>` |-------------- |
+| `<portNumber>502</ipaddress>` |-------------- |
+| `<coilAddress>1</coilAddress>` |-------------- |
+| `<timeout>4000</timeout>` |-------------- |
+| `<coilTriggerValue>true</coilTriggerValue>` |-------------- |
+| `<semiPalletCoilAddress>2</semiPalletCoilAddress>` |-------------- |
+| `</modbus>` |-------------- |
 | `</productionLine>` |-------------- |
 | `</productionLines>` |-------------- |
 
