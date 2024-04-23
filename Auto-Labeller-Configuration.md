@@ -180,6 +180,20 @@ Some of the configuration items held in the XML below will share the same name a
 |<sub>  `   <field name="BASE_QUANTITY" format="0000"/>` </sub>| |
 |<sub>  `</formats>`</sub> |<sub>--------------</sub> |
 
+
+## sscc.xml
+
+````xml
+<?xml version="1.0" encoding="UTF-8"?>
+<sscc>
+    <prefix>384133182</prefix>
+    <sequence>00011079</sequence>
+    <checkDigit>3</checkDigit>
+    <warninglimit>00021030</warninglimit>
+    <upperlimit>00030000</upperlimit>
+</sscc>
+````
+
 ## email.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -273,16 +287,4 @@ Some of the configuration items held in the XML below will share the same name a
 </emailSettings>
 ````
 
-## sscc.xml
-
-````xml
-<?xml version="1.0" encoding="UTF-8"?>
-<sscc>
-    <prefix>384133182</prefix>
-    <sequence>00011079</sequence>
-    <checkDigit>3</checkDigit>
-    <warninglimit>00021030</warninglimit>
-    <upperlimit>00030000</upperlimit>
-</sscc>
-````
 
