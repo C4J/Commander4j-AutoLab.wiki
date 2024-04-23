@@ -154,7 +154,7 @@ Some of the configuration items held in the XML below will share the same name a
 | `<url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>` | URL which includes dpi and paper size|
 | `</labelary>` |-------------- |
 | `<productionLines>` |-------------- |
-| `<productionLine name="LINE 1" enabled="Y">` | |
+| `<productionLine name="LINE 1" enabled="Y">` |-------------- |
 | `<modbus name="ADAM-6050">` | Description of the Modbus device|
 | `<ipaddress>127.0.0.1</ipaddress>` |IP Address of the Modbus device |
 | `<portNumber>502</ipaddress>` |Port number of the Modbus device |
