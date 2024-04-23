@@ -172,6 +172,13 @@ Some of the configuration items held in the XML below will share the same name a
 | `   <fieldName csv="PROD_QUANTITY" db="QUANTITY"/>` | |
 | `   <fieldName csv="DATE_OF_MANUFACTURE" db="DATE_CREATED"/>` | |
 | `</fieldNamesLookup>` |-------------- |
+| `<clone>` |-------------- |
+| `   <field from="QUANTITY" to="QUANTITY_DECIMALS"/>` | |
+| `</clone>` |-------------- |
+| `<formats>` |-------------- |
+| `   <field name="QUANTITY" format="0000"/>` | |
+| `   <field name="BASE_QUANTITY" format="0000"/>` | |
+| `</formats>` |-------------- |
 
 ## email.xml
 ````xml
