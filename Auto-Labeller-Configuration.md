@@ -4,6 +4,8 @@ The configuration file which is called config.xml is located in the xml/config f
 
 A single instance of the application can support multiple printers if required. In this example it's setup to support 2 production lines each with 1 printer.
 
+One of the core concepts underlying the design of this module is resilience. It is designed so that it can be run even if there is a network or server/database issue. As far as is practical the software is designed to be self contained and to accept data from external systems via ascii files rather than a database connection.
+
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <config name="AutoLab">
@@ -134,6 +136,8 @@ A single instance of the application can support multiple printers if required. 
 | `<pallet ssccPerPallet="1" labelsPerSSCC="2"/>` | Two types of pallet configuration are supported pallet and semiPallet |
 | `<semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` |  Two types of pallet configuration are supported pallet and semiPallet |
 | `</labels>` | -------------- |
+| <batchFormats> | -------------- |
+| </batchFormats> | -------------- |
 
 
 ## email.xml
