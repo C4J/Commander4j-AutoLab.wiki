@@ -1,6 +1,6 @@
 ## config.xml
 
-The configuration file which is called config.xml is located in the xml/config folder.
+The configuration file which is called config.xml is located in the xml/config folder. An example file is shown below and a description of it's contents follow.
 
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
