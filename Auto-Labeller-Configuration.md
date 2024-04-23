@@ -57,9 +57,9 @@ The configuration file which is called config.xml is located in the xml/config f
     
     <productionLines>
         
-        <!-- CETEC 2 -->
-        <!-- CAMBIAR LA IP DEL ADAM > -->
-        <productionLine name="CETEC 2" enabled="Y"> 
+        <!-- LINE1 1 -->
+
+        <productionLine name="LINE 1" enabled="Y"> 
             <modbus name="ADAM-6050">
                 <ipAddress>127.0.0.1</ipAddress>
                 <portNumber>502</portNumber>
@@ -68,13 +68,13 @@ The configuration file which is called config.xml is located in the xml/config f
                 <coilTriggerValue>true</coilTriggerValue>
                 <semiPalletCoilAddress>2</semiPalletCoilAddress>
             </modbus>
-            <printer name="CETEC 2"/>
-            <SSCC filename="CETEC 2.xml"/>
+            <printer name="LABELLER 1"/>
+            <SSCC filename="LABELLER 1.xml"/>
         </productionLine>
         
-        <!-- CETEC 4 -->
+        <!-- LINE 2 -->
         
-       <productionLine name="CETEC 4" enabled="N"> 
+       <productionLine name="LINE 2" enabled="Y"> 
             <modbus name="ADAM-6050">
                 <ipAddress>127.0.0.1</ipAddress>
                 <portNumber>502</portNumber>
@@ -83,40 +83,10 @@ The configuration file which is called config.xml is located in the xml/config f
                 <coilTriggerValue>true</coilTriggerValue>
                 <semiPalletCoilAddress>4</semiPalletCoilAddress>
             </modbus> 
-            <printer name="CETEC 4"/>
-            <SSCC filename="CETEC 4.xml"/>
+            <printer name="LABELLER 2"/>
+            <SSCC filename="LABELLER 2.xml"/>
         </productionLine>
-        
-        <!-- CETEC 5 -->
-       
-        <productionLine name="CETEC 5" enabled="N"> 
-            <modbus name="ADAM-6050">
-                <ipAddress>127.0.0.1</ipAddress>
-                <portNumber>502</portNumber>
-                <coilAddress>5</coilAddress>
-                <timeout>4000</timeout>
-                <coilTriggerValue>true</coilTriggerValue>
-                <semiPalletCoilAddress>6</semiPalletCoilAddress>
-            </modbus>    
-            <printer name="CETEC 5"/>
-            <SSCC filename="CETEC 5.xml"/>
-        </productionLine>
-        
-        <!-- CETEC 6 -->
-        
-       <productionLine name="CETEC 6" enabled="N"> 
-            <modbus name="ADAM-6050">
-                <ipAddress>127.0.0.1</ipAddress>
-                <portNumber>502</portNumber>
-                <coilAddress>7</coilAddress>
-                <timeout>4000</timeout>
-                <coilTriggerValue>true</coilTriggerValue>
-                <semiPalletCoilAddress>8</semiPalletCoilAddress>
-            </modbus>  
-            <printer name="CETEC 6"/>
-            <SSCC filename="CETEC 6.xml"/>
-        </productionLine>
-        
+                
     </productionLines>
     
     <!-- Alias field names so we can use unmodified .lbl templayte file -->  
