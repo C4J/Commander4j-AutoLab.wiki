@@ -165,6 +165,13 @@ Some of the configuration items held in the XML below will share the same name a
 | `      </modbus>` |-------------- |
 | `   </productionLine>` |-------------- |
 | `</productionLines>` |-------------- |
+| `<fieldNamesLookup>` | |
+| `   <fieldName csv="MATERIAL_DESCRIPTION" db="DESCRIPTION"/>` | |
+| `   <fieldName csv="PROD_EAN" db="EAN"/>` | |
+| `   <fieldName csv="PROD_UOM" db="UOM"/>` | |
+| `   <fieldName csv="PROD_QUANTITY" db="QUANTITY"/>` | |
+| `   <fieldName csv="DATE_OF_MANUFACTURE" db="DATE_CREATED"/>` | |
+| `</fieldNamesLookup>` | |
 
 ## email.xml
 ````xml
