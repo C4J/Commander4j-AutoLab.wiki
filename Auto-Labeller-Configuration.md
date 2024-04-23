@@ -1,6 +1,8 @@
 ## config.xml
 
-The configuration file which is called config.xml is located in the xml/config folder. An example file is shown below and a description of it's contents follow.
+The configuration file which is called config.xml is located in the xml/config folder. An example file is shown below and a description of it's contents follow. 
+
+A single instance of the application can support multiple printers if required. In this example it's setup to support 2 production lines each with 1 printer.
 
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
