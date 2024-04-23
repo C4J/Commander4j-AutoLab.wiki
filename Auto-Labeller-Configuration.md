@@ -136,8 +136,8 @@ One of the core concepts underlying the design of this module is resilience. It 
 | `<pallet ssccPerPallet="1" labelsPerSSCC="2"/>` | Two types of pallet configuration are supported pallet and semiPallet |
 | `<semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` |  Two types of pallet configuration are supported pallet and semiPallet |
 | `</labels>` | -------------- |
-| <batchFormats> | -------------- |
-| </batchFormats> | -------------- |
+| `<batchFormats>` | -------------- |
+| `</batchFormats>` | -------------- |
 
 
 ## email.xml
