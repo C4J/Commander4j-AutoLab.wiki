@@ -141,7 +141,15 @@ Some of the configuration items held in the XML below will share the same name a
 | `<batchFormats>` | -------------- |
 | `<customer id="SELF" pattern="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}"/>` | The format of the system generated batch number on a customer by customer basis.|
 | `</batchFormats>` | -------------- |
-
+| `<controls>` | -------------- |
+| `<system key="HOST REF" value="DEMO>` | Used in the creation of production confirmation messages back to Commander4j or other |
+| `<system key="PLANT" value="1234">` | Used in the creation of production confirmation messages back to Commander4j or other |
+| `<system key="BATCH_FORMAT" value="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}">` | Default Batch Format if no customer specific one defined. |
+| `<system key="BATCH_EXPIRY_TIME" value="-">` | Determines the format of the batch expiry time. |
+| `<system key="LABEL_HEADER_COMMENT" value="Free format text">` | Optional text message on label |
+| `<system key="EXPIRY DATE MODE" value="SSCC">` | BATCH or SSCC |
+| `<system key="SSCC AUTO CONFIRM" value="Y">` | Flag to determine if Commander4j automatically determines that the pallet exists and can be confirmed - OR requires a separate confirmation scan. |
+| `</controls>` | -------------- |
 
 ## email.xml
 ````xml
