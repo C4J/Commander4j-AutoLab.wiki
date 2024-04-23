@@ -123,9 +123,9 @@ Some of the configuration items held in the XML below will share the same name a
 
 | Element | Description |
 | :- | :- |
-|<sub>  `<debug suppressLabelPrint="false" suppressOutputMessage="false"/>`</sub> | This section is used for test/debug purposes only. By changing these values you can run the Auto Labeller module and suppress either the Label and/or the Message to Commander4j. (Production Declaration / Goods Receipt) | 
-|<sub>  `<watchDog port="8000"/>`</sub> | This is used to ensure that only 1 instance of the software can be running at once. If a second instance is loaded then the first copy is requested to close automatically. |
-|<sub>  `<email enabled="false"/>`</sub> | This option allows you to enable or disable the generation of emails by the application. You need to have configured EMAIL.XML correctly if emails are to be sent. |
+|<sub>  `<debug suppressLabelPrint="false" suppressOutputMessage="false"/>`</sub> |<sub> This section is used for test/debug purposes only. By changing these values you can run the Auto Labeller module and suppress either the Label and/or the Message to Commander4j. (Production Declaration / Goods Receipt)</sub> | 
+|<sub>  `<watchDog port="8000"/>`</sub> | <sub>This is used to ensure that only 1 instance of the software can be running at once. If a second instance is loaded then the first copy is requested to close automatically.</sub> |
+|<sub>  `<email enabled="false"/>`</sub> | <sub>This option allows you to enable or disable the generation of emails by the application. You need to have configured EMAIL.XML correctly if emails are to be sent.</sub> |
 |<sub>  `<updateURL>file:/myupdatepath/updates.xml</updateURL>`</sub> | Where to look for updates. |
 |<sub> `<updateMode>MANUAL</updateMode>`</sub> | Can be either MANUAL or AUTOMATIC |
 |<sub> `<paths>`</sub> | -------------- |
