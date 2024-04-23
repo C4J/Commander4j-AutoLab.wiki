@@ -153,6 +153,9 @@ Some of the configuration items held in the XML below will share the same name a
 | `<labelary enabled="true">` | The application can display a preview of the label using a very useful webite https://labelary.com/viewer.html |
 | `<url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>` | URL which includes dpi and paper size|
 | `</labelary>` |-------------- |
+| `<productionLines>` |-------------- |
+
+| `</productionLines>` |-------------- |
 
 ## email.xml
 ````xml
