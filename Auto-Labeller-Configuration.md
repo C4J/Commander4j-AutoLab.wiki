@@ -137,35 +137,35 @@ Some of the configuration items held in the XML below will share the same name a
 |<sub>  `<labels>`</sub> | <sub>--------------</sub> |
 |<sub>  `   <pallet ssccPerPallet="1" labelsPerSSCC="2"/>` </sub>| <sub>Two types of pallet configuration are supported pallet and semiPallet</sub> |
 |<sub>  `   <semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` </sub>| <sub>Two types of pallet configuration are supported pallet and semiPallet</sub> |
-|<sub>  `</labels>`</sub> | -------------- |
-|<sub>  `<batchFormats>`</sub> | -------------- |
-|<sub>  `<customer id="SELF" pattern="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}"/>`</sub> | The format of the system generated batch number on a customer by customer basis.|
-|<sub>  `</batchFormats>`</sub> | -------------- |
-|<sub>  `<controls>` </sub>| -------------- |
-|<sub>  `   <system key="HOST REF" value="DEMO>`</sub> | Used in the creation of production confirmation messages back to Commander4j or other |
-|<sub>  `   <system key="PLANT" value="1234">` </sub>| Used in the creation of production confirmation messages back to Commander4j or other |
-|<sub>  `   <system key="BATCH_FORMAT" value="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}">`</sub> | Default Batch Format if no customer specific one defined. |
-|<sub>  `   <system key="BATCH_EXPIRY_TIME" value="-">` </sub>| Determines the format of the batch expiry time. |
-|<sub>  `   <system key="LABEL_HEADER_COMMENT" value="Free format text">` </sub>| Optional text message on label |
-|<sub>  `   <system key="EXPIRY DATE MODE" value="SSCC">` </sub>| BATCH or SSCC |
-|<sub>  `   <system key="SSCC AUTO CONFIRM" value="Y">` </sub>| Flag to determine if Commander4j automatically determines that the pallet exists and can be confirmed - OR requires a separate confirmation scan. |
-|<sub>  `</controls>`</sub> | -------------- |
-|<sub>  `<labelary enabled="true">` </sub>| The application can display a preview of the label using a very useful webite https://labelary.com/viewer.html |
-|<sub>  `   <url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>`</sub> | URL which includes dpi and paper size|
-|<sub>  `</labelary>` </sub>|-------------- |
-|<sub>  `<productionLines>`</sub> |-------------- |
-|<sub>  `   <productionLine name="LINE 1" enabled="Y">`</sub> |-------------- |
-|<sub>  `      <modbus name="ADAM-6050">`</sub> | Description of the Modbus device|
-|<sub>  `         <ipaddress>127.0.0.1</ipaddress>`</sub> |IP Address of the Modbus device |
-|<sub>  `         <portNumber>502</ipaddress>`</sub> |Port number of the Modbus device |
-|<sub>  `         <coilAddress>1</coilAddress>`</sub> |The coil number to monitor for trigger events |
-|<sub>  `         <timeout>4000</timeout>` </sub>|Modbus timeout |
-|<sub>  `         <coilTriggerValue>true</coilTriggerValue>`</sub> |Trigger value |
-|<sub>  `         <semiPalletCoilAddress>2</semiPalletCoilAddress>`</sub> |Alternative coil to use for secondary pallet configuration.|
-|<sub>  `      </modbus>`</sub> |-------------- |
-|<sub>  `   </productionLine>`</sub> |-------------- |
-|<sub>  `</productionLines>`</sub> |-------------- |
-|<sub>  `<fieldNamesLookup>`</sub> |-------------- |
+|<sub>  `</labels>`</sub> | <sub>--------------</sub> |
+|<sub>  `<batchFormats>`</sub> | <sub>--------------</sub> |
+|<sub>  `<customer id="SELF" pattern="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}"/>`</sub> | <sub>The format of the system generated batch number on a customer by customer basis.</sub>|
+|<sub>  `</batchFormats>`</sub> | <sub>--------------</sub> |
+|<sub>  `<controls>` </sub>| <sub>--------------</sub> |
+|<sub>  `   <system key="HOST REF" value="DEMO>`</sub> | <sub>Used in the creation of production confirmation messages back to Commander4j or other</sub> |
+|<sub>  `   <system key="PLANT" value="1234">` </sub>| <sub>Used in the creation of production confirmation messages back to Commander4j or other</sub> |
+|<sub>  `   <system key="BATCH_FORMAT" value="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}">`</sub> | <sub>Default Batch Format if no customer specific one defined.</sub> |
+|<sub>  `   <system key="BATCH_EXPIRY_TIME" value="-">` </sub>| <sub>Determines the format of the batch expiry time.</sub> |
+|<sub>  `   <system key="LABEL_HEADER_COMMENT" value="Free format text">` </sub>| <sub>Optional text message on label</sub> |
+|<sub>  `   <system key="EXPIRY DATE MODE" value="SSCC">` </sub>| <sub>BATCH or SSCC</sub> |
+|<sub>  `   <system key="SSCC AUTO CONFIRM" value="Y">` </sub>| <sub>Flag to determine if Commander4j automatically determines that the pallet exists and can be confirmed - OR requires a separate confirmation scan.</sub> |
+|<sub>  `</controls>`</sub> | <sub>--------------</sub> |
+|<sub>  `<labelary enabled="true">` </sub>| <sub>The application can display a preview of the label using a very useful webite https://labelary.com/viewer.html</sub> |
+|<sub>  `   <url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>`</sub> | <sub>URL which includes dpi and paper size</sub>|
+|<sub>  `</labelary>` </sub>|<sub>-------------- </sub>|
+|<sub>  `<productionLines>`</sub> |<sub>--------------</sub> |
+|<sub>  `   <productionLine name="LINE 1" enabled="Y">`</sub> |<sub>--------------</sub> |
+|<sub>  `      <modbus name="ADAM-6050">`</sub> | <sub>Description of the Modbus device</sub>|
+|<sub>  `         <ipaddress>127.0.0.1</ipaddress>`</sub> |<sub>IP Address of the Modbus device</sub> |
+|<sub>  `         <portNumber>502</ipaddress>`</sub> |<sub>Port number of the Modbus device</sub> |
+|<sub>  `         <coilAddress>1</coilAddress>`</sub> |<sub>The coil number to monitor for trigger events</sub> |
+|<sub>  `         <timeout>4000</timeout>` </sub>|<sub>Modbus timeout</sub> |
+|<sub>  `         <coilTriggerValue>true</coilTriggerValue>`</sub> |<sub>Trigger value</sub> |
+|<sub>  `         <semiPalletCoilAddress>2</semiPalletCoilAddress>`</sub> |<sub>Alternative coil to use for secondary pallet configuration.</sub>|
+|<sub>  `      </modbus>`</sub> |<sub>--------------</sub> |
+|<sub>  `   </productionLine>`</sub> |<sub>--------------</sub> |
+|<sub>  `</productionLines>`</sub> |<sub>--------------</sub> |
+|<sub>  `<fieldNamesLookup>`</sub> |<sub>--------------</sub> |
 |<sub>  `   <fieldName csv="MATERIAL_DESCRIPTION" db="DESCRIPTION"/>`</sub> | |
 |<sub>  `   <fieldName csv="PROD_EAN" db="EAN"/>` </sub>| |
 |<sub>  `   <fieldName csv="PROD_UOM" db="UOM"/>` </sub>| |
