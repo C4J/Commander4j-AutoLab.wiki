@@ -40,8 +40,8 @@ The configuration file which is called config.xml is located in the xml/config f
     <!-- Copy of some System Keys normally read from database (jdbc) -->
     
     <controls>
-        <system key="HOST REF" value="VALIVE"/>
-        <system key="PLANT" value="0925"/>
+        <system key="HOST REF" value="DEMO"/>
+        <system key="PLANT" value="1234"/>
         <system key="BATCH FORMAT" value="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}"/>
         <system key="BATCH EXPIRY TIME" value="-"/>     
         <system key="LABEL_HEADER_COMMENT" value="Free format text"/>
