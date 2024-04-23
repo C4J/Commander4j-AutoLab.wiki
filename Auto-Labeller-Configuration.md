@@ -135,8 +135,8 @@ Some of the configuration items held in the XML below will share the same name a
 | `<ssccSequence path=""/>` | If left blank this path will default to the xml/sscc folder within the application folder. You can override this if necessary by specifying a path here. |
 | `</paths>` | -------------- |
 | `<labels>` | -------------- |
-| `<pallet ssccPerPallet="1" labelsPerSSCC="2"/>` | Two types of pallet configuration are supported pallet and semiPallet |
-| `<semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` |  Two types of pallet configuration are supported pallet and semiPallet |
+| `   <pallet ssccPerPallet="1" labelsPerSSCC="2"/>` | Two types of pallet configuration are supported pallet and semiPallet |
+| `   <semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` |  Two types of pallet configuration are supported pallet and semiPallet |
 | `</labels>` | -------------- |
 | `<batchFormats>` | -------------- |
 | `<customer id="SELF" pattern="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}"/>` | The format of the system generated batch number on a customer by customer basis.|
@@ -154,16 +154,16 @@ Some of the configuration items held in the XML below will share the same name a
 | `   <url>http://api.labelary.com/v1/printers/8dpmm/labels/6x9/0/</url>` | URL which includes dpi and paper size|
 | `</labelary>` |-------------- |
 | `<productionLines>` |-------------- |
-| `<productionLine name="LINE 1" enabled="Y">` |-------------- |
-| `<modbus name="ADAM-6050">` | Description of the Modbus device|
-| `<ipaddress>127.0.0.1</ipaddress>` |IP Address of the Modbus device |
-| `<portNumber>502</ipaddress>` |Port number of the Modbus device |
-| `<coilAddress>1</coilAddress>` |The coil number to monitor for trigger events |
-| `<timeout>4000</timeout>` |Modbus timeout |
-| `<coilTriggerValue>true</coilTriggerValue>` |Trigger value |
-| `<semiPalletCoilAddress>2</semiPalletCoilAddress>` |Alternative coil to use for secondary pallet configuration.|
-| `</modbus>` |-------------- |
-| `</productionLine>` |-------------- |
+| `   <productionLine name="LINE 1" enabled="Y">` |-------------- |
+| `      <modbus name="ADAM-6050">` | Description of the Modbus device|
+| `         <ipaddress>127.0.0.1</ipaddress>` |IP Address of the Modbus device |
+| `         <portNumber>502</ipaddress>` |Port number of the Modbus device |
+| `         <coilAddress>1</coilAddress>` |The coil number to monitor for trigger events |
+| `         <timeout>4000</timeout>` |Modbus timeout |
+| `         <coilTriggerValue>true</coilTriggerValue>` |Trigger value |
+| `         <semiPalletCoilAddress>2</semiPalletCoilAddress>` |Alternative coil to use for secondary pallet configuration.|
+| `      </modbus>` |-------------- |
+| `   </productionLine>` |-------------- |
 | `</productionLines>` |-------------- |
 
 ## email.xml
