@@ -6,6 +6,8 @@ A single instance of the application can support multiple printers if required. 
 
 One of the core concepts underlying the design of this module is resilience. It is designed so that it can be run even if there is a network or server/database issue. As far as is practical the software is designed to be self contained and to accept data from external systems via ascii files rather than a database connection.
 
+Some of the configuration items held in the XML below will share the same name as their Commander4j counterparts which are stored in the database.
+
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <config name="AutoLab">
@@ -137,6 +139,7 @@ One of the core concepts underlying the design of this module is resilience. It 
 | `<semiPallet ssccPerPallet="2" labelsPerSSCC="2"/>` |  Two types of pallet configuration are supported pallet and semiPallet |
 | `</labels>` | -------------- |
 | `<batchFormats>` | -------------- |
+| `<customer id="SELF" pattern="{YEAR1}{JULIAN_DAY}{PROCESS_ORDER}"/>` | The format of the system generated batch number on a customer by customer basis.|
 | `</batchFormats>` | -------------- |
 
 
