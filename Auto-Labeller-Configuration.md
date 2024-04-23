@@ -155,12 +155,12 @@ Some of the configuration items held in the XML below will share the same name a
 | `</labelary>` |-------------- |
 | `<productionLines>` |-------------- |
 | `<productionLine name="LINE 1" enabled="Y">` | |
-| `<modbus name="LINE 1">` | |
-| `<ipaddress>127.0.0.1</ipaddress>` |-------------- |
-| `<portNumber>502</ipaddress>` |-------------- |
-| `<coilAddress>1</coilAddress>` |-------------- |
-| `<timeout>4000</timeout>` |-------------- |
-| `<coilTriggerValue>true</coilTriggerValue>` |-------------- |
+| `<modbus name="ADAM-6050">` | Description of the Modbus device|
+| `<ipaddress>127.0.0.1</ipaddress>` |IP Address of the Modbus device |
+| `<portNumber>502</ipaddress>` |Port number of the Modbus device |
+| `<coilAddress>1</coilAddress>` |The coil number to monitor for trigger events |
+| `<timeout>4000</timeout>` |Modbus timeout |
+| `<coilTriggerValue>true</coilTriggerValue>` |Trigger value |
 | `<semiPalletCoilAddress>2</semiPalletCoilAddress>` |-------------- |
 | `</modbus>` |-------------- |
 | `</productionLine>` |-------------- |
