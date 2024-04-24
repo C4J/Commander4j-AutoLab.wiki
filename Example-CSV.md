@@ -6,3 +6,6 @@ The example CSV data shown below is automatically exported when someone assigns 
 ````
 
 <img width="946" alt="AutoLab4j_CSV_Dataset" src="https://github.com/C4J/Commander4j-AutoLab/assets/20553038/5097982c-a06a-40e6-91e1-6e8f84e92a2e">
+
+The above image is the same data as the CSV in a format which is a little easier to understand.
+
