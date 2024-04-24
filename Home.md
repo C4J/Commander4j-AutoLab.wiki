@@ -6,6 +6,8 @@ It was created to compliment the Commander4j application but in theory could be 
 
 The data used for the label is supplied in a CSV See [[Example CSV]].
 
+The label template file is combined with the data to create the commands sent to the printer. See [[Example ZPL]]
+
 There are four main sections to this document
 
 * [[Example User Interface]]
