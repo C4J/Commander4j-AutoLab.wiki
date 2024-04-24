@@ -6,7 +6,7 @@ The order is assigned to the production line in Commander4j which exports all th
 
 Autolab4j collects the dataset and loads it into memory.
 
-When a modbus request to print a label is received the format of the label is loaded from the nominated label template file (specified in the CSV) and combined with the data in the dataset. The result it then sent to the labeller via a direct TCP/IP socket connection.
+When a modbus request to print a label is received the format of the label is loaded from the nominated label template file (specified in the CSV) and combined with the data in the dataset. The SSCC (Pallet Number) is a sequential number plus check digit and this is read from an xml file. The result it then sent to the labeller via a direct TCP/IP socket connection.
 
 A good way of rendering ZPL to see what the label looks like is to use the [Labelary](https://labelary.com/viewer.html) website.
 
