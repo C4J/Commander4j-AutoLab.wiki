@@ -6,3 +6,5 @@ When the AutoLab4j program starts it will open a window for each of the configur
 In the example config there are 2 production lines / printers and you will see a tray icon for each one. There will also be a tray icon which enables you to quit the application.
 
 <img width="527" alt="AutoLab4j_2" src="https://github.com/C4J/Commander4j-AutoLab/assets/20553038/4452ce63-fbad-48ac-a8be-f17539e21763">
+
+Each of the windows on screen can be moved and minimised if you prefer. Once you have them in a convenient layout you can use the option shown above to save the layout.
