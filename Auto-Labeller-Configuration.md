@@ -160,6 +160,7 @@ Some of the configuration items held in the XML below will share the same name a
 |<sub>  `         <portNumber>502</ipaddress>`</sub> |<sub>Port number of the Modbus device</sub> |
 |<sub>  `         <coilAddress>1</coilAddress>`</sub> |<sub>The coil number to monitor for trigger events</sub> |
 |<sub>  `         <timeout>4000</timeout>` </sub>|<sub>Modbus timeout</sub> |
+|<sub>  `         <retryDelay>4000</retryDelay>` </sub>|<sub>Delay before trying to connect again</sub> |
 |<sub>  `         <coilTriggerValue>true</coilTriggerValue>`</sub> |<sub>Trigger value</sub> |
 |<sub>  `         <semiPalletCoilAddress>2</semiPalletCoilAddress>`</sub> |<sub>Alternative coil to use for secondary pallet configuration.</sub>|
 |<sub>  `      </modbus>`</sub> |<sub>--------------</sub> |
