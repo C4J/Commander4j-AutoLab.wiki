@@ -11,7 +11,7 @@ The label template file is combined with the data to create the commands sent to
 There are four main sections to this document
 
 * [[Example User Interface]]
-* Commander4j Configuration
+* [Commander4j Configuration](https://github.com/C4J/Commander4j/wiki/Production-Lines-&-Labellers)
 * Auto Labeller Installation
 * [[Auto Labeller Configuration]]
 * Operation of the application
