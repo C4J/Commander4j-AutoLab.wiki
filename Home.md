@@ -18,7 +18,7 @@ There are four main sections to this document
 * [Commander4j Configuration](https://github.com/C4J/Commander4j/wiki/Production-Lines-&-Labellers) (Link to Commander4j Wiki)
 * Auto Labeller Installation
 * [[Auto Labeller Configuration]]
-* Operation of the application
+* [[Operation of the application]]
 
 
 <img width="1214" alt="AutoLab4j_3" src="https://github.com/C4J/Commander4j-AutoLab/assets/20553038/cce2d314-7519-4ebd-8575-de3451bfe598">
