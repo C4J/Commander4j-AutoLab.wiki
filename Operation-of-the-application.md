@@ -1,3 +1,5 @@
 The easiest way to work with the AutoLab4j application is to drive it from the Commander4j desktop software. In the screen below you will see the Pallet Labelling screen. The operator selects the order and then uses the "Assign to Labeller" button. They can then choose the production line which the order data is sent to. This data is exported via the Commander4j Interfaces in CSV format. The autolab program retains a copy of this data and will use it to generate a label (and declare a pallet as being produced) in response to a Modbus signal.
 
+More information on label printing can be found in the Commander4j wiki in the [Production Declaration](https://github.com/C4J/Commander4j/wiki/Production-Declaration) and [Pallet Label](https://github.com/C4J/Commander4j/wiki/Pallet-Label) pages. The data exported from the Commander4j is written to the folder defined within the [Production Lines](https://github.com/C4J/Commander4j/wiki/Production-Lines-%26-Labellers) screen.
+
 <img width="1036" alt="AutoLab_Operation1" src="https://github.com/C4J/Commander4j-AutoLab/assets/20553038/27b2759e-3a5b-4811-82b5-1c09ddd982d2">
